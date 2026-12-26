@@ -1,0 +1,48 @@
+{
+  "name": "bb-plugin-network-fix",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Mitigates Node.js connection timeouts in bb on slow or unreliable dual-stack networks.",
+  "license": "MIT",
+  "keywords": [
+    "bb-plugin",
+    "network",
+    "ipv4",
+    "ipv6",
+    "codex",
+    "undici"
+  ],
+  "engines": {
+    "bb": "~0.52.0",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Network Fix [Experimental]",
+    "description": "Adjusts bb's Node.js connection defaults to reduce IPv4/IPv6 timeouts without changing OS settings.",
+    "branding": {
+      "icon": "Zap"
+    },
+    "server": "./server.ts",
+    "skills": [
+      "skills"
+    ]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "bb plugin build"
+  },
+  "files": [
+    "server.ts",
+    "src",
+    "skills",
+    "README.md",
+    "PLUGIN_OVERVIEW.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "README.ru.md",
+    "PUBLISH.md",
+    "test",
+    "dist",
+    "VERIFICATION.md"
+  ]
+}

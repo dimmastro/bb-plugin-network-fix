@@ -17,10 +17,13 @@
     "bbPluginSdk": ">=0.6.255"
   },
   "bb": {
-    "name": "Network Fix [Experimental]",
+    "name": "Network Fix",
     "description": "Adjusts bb's Node.js connection defaults to reduce IPv4/IPv6 timeouts without changing OS settings.",
     "branding": {
       "icon": "Zap"
+    },
+    "bbMarketplace": {
+      "category": "utilities"
     },
     "server": "./server.ts",
     "skills": [

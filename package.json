@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-network-fix",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Mitigates Node.js connection timeouts in bb on slow or unreliable dual-stack networks.",
   "license": "MIT",
@@ -22,13 +22,13 @@
     "branding": {
       "icon": "Zap"
     },
-    "bbMarketplace": {
-      "category": "utilities"
-    },
     "server": "./server.ts",
     "skills": [
       "skills"
     ]
+  },
+  "bbMarketplace": {
+    "category": "utilities"
   },
   "scripts": {
     "test": "node --test test/*.test.js",
